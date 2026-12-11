@@ -2,6 +2,8 @@
 
 **Domain Modelling Copilot** is an intelligent web-based assistant that revolutionizes how you create domain models from natural language descriptions. Simply describe your business ideas, software requirements, or system concepts in plain English, and watch as our AI-powered tool transforms them into professional domain models and UML diagrams automatically.
 
+[Watch the demo](https://darshanscripts.github.io/darshan-shah-portfolio/projects/domain-modelling-copilot/dmc-demo.mp4) · [Architecture diagrams](#system-architecture--design)
+
 ## Motivation
 
 Domain modeling is a crucial skill in software engineering, but traditional approaches often require learning complex tools and manual diagram creation, which can be time-consuming and intimidating for students and professionals alike. This project addresses the gap between natural language requirements and structured domain models by leveraging AI technology. Our motivation is to democratize domain modeling by making it accessible through conversational interfaces, allowing users to focus on the conceptual aspects rather than technical tool mastery. This approach not only accelerates the learning process for students but also enhances productivity for experienced practitioners who need to quickly prototype and iterate on domain models.
